@@ -1,0 +1,14 @@
+# data: must not be redistributed
+data/
+*.csv
+*.parquet
+!results/test_predictions/*.csv
+# models
+checkpoints/
+*.bin
+*.pt
+*.safetensors
+# secrets and clutter
+.env
+.ipynb_checkpoints/
+__pycache__/
