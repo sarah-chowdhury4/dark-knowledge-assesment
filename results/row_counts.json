@@ -1,0 +1,31 @@
+{
+  "before": {
+    "train": 12575,
+    "val": 1567,
+    "test": 1586
+  },
+  "after": {
+    "train": 10023,
+    "val": 1485,
+    "test": 1586
+  },
+  "removed": {
+    "train": {
+      "start": 12575,
+      "empty text": 0,
+      "also in test": -425,
+      "also in val": -418,
+      "conflicting labels": -296,
+      "repeats": -1413,
+      "end": 10023
+    },
+    "val": {
+      "start": 1567,
+      "empty text": 0,
+      "also in test": -63,
+      "conflicting labels": -2,
+      "repeats": -17,
+      "end": 1485
+    }
+  }
+}
